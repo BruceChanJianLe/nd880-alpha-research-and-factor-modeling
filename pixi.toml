@@ -1,0 +1,36 @@
+[workspace]
+authors = ["Chan Jian Le <jianle001@e.ntu.edu.sg>"]
+channels = ["conda-forge"]
+name = "master"
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+python = "3.6.*"
+jupyterlab = "*"
+jupyterlab_vim = "*"
+
+# core scientific stack (versions driven by zipline's pins, locked in pixi.lock)
+numpy = "*"
+pandas = "*"
+scipy = "*"
+scikit-learn = "==0.24.2"
+matplotlib-base = "*"
+plotly = "*"
+requests = "*"
+tqdm = "*"
+cvxpy = "*"
+colour = "==0.1.5"
+
+# the project's core libraries
+zipline = "==1.4.1"
+alphalens = "*"
+
+# pins to keep py3.6-incompatible noarch transitive deps in check
+alembic = "<1.5"
+mako = "<1.2"
+iso3166 = "<2.1"
+importlib_resources = "*"
+dataclasses = "*"
