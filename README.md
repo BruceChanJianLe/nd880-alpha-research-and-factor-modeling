@@ -64,17 +64,17 @@ $$\max_{x}\; \alpha^{\top}x$$
 
 _subject to_
 
-- $x^{\top}\Sigma x \le \text{risk\_cap}^{2}$  
+- $x^{\top}\Sigma x \le \text{risk-cap}^{2}$  
   _Maximize the objective (e.g., expected return) without taking more than the allowed amount of risk._  
-  _Portfolio **variance budget**, with $\Sigma = BFB^{\top}+S$_   
-- $\text{factor\_min} \le B^{\top}x \le \text{factor\_max}$  
+  _Portfolio **variance budget**, with_ $\Sigma = BFB^{\top}+S$  
+- $\text{factor-min} \le B^{\top}x \le \text{factor-max}$  
   _Keep the portfolio's exposure to every factor within acceptable lower and upper bounds,
   and not too heavily tilted toward or against any single factor_  
 - $\mathbf{1}^{\top}x = 0$  
   _**Dollar-neutral**: Total long positions = Total short positions._  
 - $\lVert x \rVert_{1} \le 1$  
   _**Gross leverage** capped at 1. The total long and short exposure combined does not exceed 100% of the portfolio._  
-- $\text{weights\_min} \le x \le \text{weights\_max}$  
+- $\text{weights-min} \le x \le \text{weights-max}$  
   _No single stock can have a weight smaller than weights_min or larger than weights_max._  
 
 1. **Objective & constraints**:  
